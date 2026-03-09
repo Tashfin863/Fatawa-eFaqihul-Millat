@@ -1,0 +1,5 @@
+{
+  "name": "ফাতাওয়ায়ে ফকীহুল মিল্লাত",
+  "description": "An AI assistant that answers fatwa-related questions based strictly on provided notes.",
+  "requestFramePermissions": []
+}
